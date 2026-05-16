@@ -392,9 +392,17 @@ nav ul li a:hover{
 
 .skill-item{
 
-    padding:18px;
+    height:90px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
 
     text-align:center;
+
+    padding:18px;
 
     border-radius:18px;
 
@@ -407,6 +415,10 @@ nav ul li a:hover{
     transition:0.3s;
 
     cursor:pointer;
+
+    font-weight:500;
+
+    line-height:1.5;
 
 }
 
@@ -565,5 +577,117 @@ nav ul li a:hover{
     color:#cbd5e1;
 
     line-height:1.7;
+
+}
+/* PROJECT EXTRA */
+
+.project-top{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin-bottom:18px;
+
+}
+
+.project-status{
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    background:
+    rgba(0,255,170,0.12);
+
+    color:#00ffaa;
+
+}
+
+.project-status.working{
+
+    background:
+    rgba(255,170,0,0.12);
+
+    color:#ffb020;
+
+}
+
+.project-status.future{
+
+    background:
+    rgba(140,0,255,0.12);
+
+    color:#b266ff;
+
+}
+
+.project-tech{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.project-tech span{
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    background:
+    rgba(255,255,255,0.06);
+
+    font-size:13px;
+
+    color:#cbd5e1;
+
+}
+
+.project-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:12px 18px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+        90deg,
+        #00f5ff,
+        #8f00ff
+    );
+
+    transition:0.3s;
+
+}
+
+.project-btn:hover{
+
+    transform:
+    translateY(-4px);
+
+    box-shadow:
+    0 0 25px rgba(0,255,255,0.3);
 
 }
